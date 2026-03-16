@@ -12,6 +12,7 @@ It is a project in which we try to predict that new employee will leave the comp
 ## Key Libraries\Technologies Used :
 1. Big Query
 2. Google Colab
-3. Pycaret
-4. Looker Studio
+3. Pandas
+4. Pycaret
+5. Looker Studio
 
